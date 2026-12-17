@@ -1,0 +1,149 @@
+<!doctype html>
+<html lang="fr">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#2D3134">
+  <meta name="description" content="Carte de visite numérique de Magloire Ibenge Mwanza, Fondateur & CEO de ULINZI Technology.">
+  <title>Magloire Ibenge Mwanza | Carte de visite</title>
+  <style>
+    :root{--orange:#E05326;--dark:#2D3134;--ink:#202326;--muted:#687078;--line:#e7e9eb;--paper:#fff}
+    *{box-sizing:border-box}
+    body{margin:0;background:#f2f3f4;color:var(--ink);font-family:Inter,ui-sans-serif,system-ui,-apple-system,"Segoe UI",sans-serif}
+    .wrap{max-width:760px;margin:0 auto;padding:28px 16px 44px}
+    .card{overflow:hidden;background:var(--paper);border:1px solid #e5e7e9;border-radius:24px;box-shadow:0 18px 55px rgba(25,30,35,.10)}
+    .top{background:var(--dark);color:#fff;padding:28px 26px 30px;text-align:center}
+    .logo{display:block;width:min(100%,390px);height:auto;margin:0 auto 22px;border-radius:10px;background:#fff}
+    .eyebrow{color:#ff9b76;text-transform:uppercase;letter-spacing:.16em;font-size:11px;font-weight:800}
+    h1{font-size:clamp(27px,6vw,40px);line-height:1.1;margin:10px 0 8px;letter-spacing:-.04em}
+    .role{font-size:16px;color:#f0f1f2;margin:0}
+    .company{color:#ff8a5c;font-weight:800}
+    .tagline{font-size:14px;color:#cdd1d4;margin:18px 0 0}
+    .content{padding:26px}
+    .intro{font-size:15px;line-height:1.65;color:#42494f;margin:0 0 22px;text-align:center}
+    .actions{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:10px}
+    a.action,button.action{appearance:none;border:1px solid var(--line);border-radius:13px;padding:14px 12px;background:#fff;color:var(--dark);text-decoration:none;font:700 14px/1.2 system-ui,-apple-system,"Segoe UI",sans-serif;display:flex;align-items:center;justify-content:center;gap:8px;cursor:pointer}
+    a.primary,button.primary{background:var(--orange);border-color:var(--orange);color:#fff}
+    .section{margin-top:28px}
+    .section h2{font-size:12px;text-transform:uppercase;letter-spacing:.13em;color:#737b82;margin:0 0 12px}
+    .services{display:flex;flex-wrap:wrap;gap:8px;justify-content:center}
+    .pill{font-size:12px;font-weight:650;color:#42494f;background:#f3f4f5;border:1px solid #e8eaec;border-radius:999px;padding:8px 11px}
+    .contact-list{display:grid;gap:10px}
+    .contact-row{display:flex;justify-content:space-between;gap:12px;padding:12px 0;border-bottom:1px solid var(--line);font-size:14px}
+    .contact-row span:first-child{color:var(--muted)}
+    .contact-row a{color:var(--dark);font-weight:700;text-decoration:none;text-align:right;overflow-wrap:anywhere}
+    .qrbox{margin-top:28px;padding:20px;border:1px solid var(--line);border-radius:18px;text-align:center;background:#fafafa}
+    #qrcode{display:flex;justify-content:center;min-height:180px;align-items:center;margin:12px auto}
+    #qrcode img,#qrcode canvas{max-width:180px;height:auto!important;padding:8px;background:#fff;border-radius:8px}
+    .qrbox p{font-size:13px;color:var(--muted);line-height:1.5;margin:8px 0 0}
+    .foot{background:#f7f7f7;text-align:center;padding:17px;color:#737b82;font-size:12px}
+    .foot strong{color:var(--orange)}
+    @media(max-width:430px){.wrap{padding:12px 10px 28px}.top{padding:22px 16px}.content{padding:20px 16px}.actions{grid-template-columns:1fr}.contact-row{font-size:13px}}
+  </style>
+</head>
+<body>
+  <main class="wrap">
+    <article class="card">
+      <header class="top">
+        <img class="logo" src="assets/ulinzi-logo.png" alt="Logo ULINZI Technology">
+        <div class="eyebrow">Carte de visite numérique</div>
+        <h1>Magloire Ibenge Mwanza</h1>
+        <p class="role">Fondateur &amp; CEO · <span class="company">ULINZI Technology</span></p>
+        <p class="tagline">Sécuriser le présent, connecter le futur.</p>
+      </header>
+
+      <section class="content">
+        <p class="intro">Entrepreneuriat technologique et solutions de sécurité électronique à Kinshasa, République démocratique du Congo.</p>
+
+        <nav class="actions" aria-label="Actions de contact">
+          <a class="action primary" href="https://wa.me/243854251398" target="_blank" rel="noopener">WhatsApp</a>
+          <a class="action" href="tel:+243854251398">Appeler</a>
+          <a class="action" href="mailto:ulinzitechnology@gmail.com">Envoyer un e-mail</a>
+          <a class="action" href="https://ulinzi-technology.pages.dev/" target="_blank" rel="noopener">Site ULINZI</a>
+          <button class="action primary" id="saveContact" type="button">Enregistrer mon contact</button>
+          <button class="action" id="shareCard" type="button">Partager ma carte</button>
+        </nav>
+
+        <section class="section">
+          <h2>Domaines d'activité</h2>
+          <div class="services">
+            <span class="pill">Vidéosurveillance</span>
+            <span class="pill">Contrôle d'accès</span>
+            <span class="pill">Pointage biométrique</span>
+            <span class="pill">Interphonie vidéo</span>
+            <span class="pill">Maintenance &amp; support</span>
+          </div>
+        </section>
+
+        <section class="section">
+          <h2>Coordonnées</h2>
+          <div class="contact-list">
+            <div class="contact-row"><span>Téléphone / WhatsApp</span><a href="tel:+243854251398">+243 854 251 398</a></div>
+            <div class="contact-row"><span>E-mail</span><a href="mailto:ulinzitechnology@gmail.com">ulinzitechnology@gmail.com</a></div>
+            <div class="contact-row"><span>Localisation</span><strong>Kinshasa, RDC</strong></div>
+            <div class="contact-row"><span>Entreprise</span><a href="https://ulinzi-technology.pages.dev/" target="_blank" rel="noopener">ULINZI Technology</a></div>
+          </div>
+        </section>
+
+        <section class="qrbox">
+          <strong>Partager cette carte</strong>
+          <div id="qrcode" aria-label="QR code de cette carte">Le QR code apparaîtra lorsque la bibliothèque sera chargée.</div>
+          <p>Scannez ce code pour ouvrir cette carte sur votre téléphone.<br>Le QR code reprend automatiquement l'adresse de la page publiée.</p>
+        </section>
+      </section>
+      <footer class="foot">© <span id="year"></span> <strong>Magloire Ibenge Mwanza</strong> · ULINZI Technology</footer>
+    </article>
+  </main>
+
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/qrcodejs/1.0.0/qrcode.min.js"></script>
+  <script>
+    document.getElementById("year").textContent = new Date().getFullYear();
+
+    // QR code basé sur l'URL réelle après publication du site.
+    const qrTarget = window.location.href.split("#")[0];
+    const qrHost = document.getElementById("qrcode");
+    if (window.QRCode) {
+      qrHost.textContent = "";
+      new QRCode(qrHost, { text: qrTarget, width: 180, height: 180, correctLevel: QRCode.CorrectLevel.H });
+    } else {
+      qrHost.textContent = "QR indisponible hors connexion. Rechargez la page avec Internet.";
+    }
+
+    const vcard = [
+      "BEGIN:VCARD",
+      "VERSION:3.0",
+      "N:Ibenge Mwanza;Magloire;;;",
+      "FN:Magloire Ibenge Mwanza",
+      "ORG:ULINZI Technology",
+      "TITLE:Fondateur & CEO",
+      "TEL;TYPE=CELL,VOICE:+243854251398",
+      "EMAIL;TYPE=INTERNET:ulinzitechnology@gmail.com",
+      "URL:https://ulinzi-technology.pages.dev/",
+      "ADR;TYPE=WORK:;;Kinshasa;;;République démocratique du Congo",
+      "NOTE:Sécuriser le présent, connecter le futur.",
+      "END:VCARD"
+    ].join("\r\n");
+
+    document.getElementById("saveContact").addEventListener("click", () => {
+      const blob = new Blob([vcard], {type:"text/vcard;charset=utf-8"});
+      const url = URL.createObjectURL(blob);
+      const a = document.createElement("a");
+      a.href = url; a.download = "Magloire-Ibenge-Mwanza.vcf";
+      document.body.appendChild(a); a.click(); a.remove();
+      URL.revokeObjectURL(url);
+    });
+
+    document.getElementById("shareCard").addEventListener("click", async () => {
+      const shareData = {title:"Magloire Ibenge Mwanza", text:"Ma carte de visite numérique – ULINZI Technology", url:qrTarget};
+      if (navigator.share) {
+        try { await navigator.share(shareData); } catch (e) {}
+      } else if (navigator.clipboard) {
+        await navigator.clipboard.writeText(qrTarget);
+        alert("Lien copié. Vous pouvez le partager.");
+      } else {
+        prompt("Copiez le lien de votre carte :", qrTarget);
+      }
+    });
+  </script>
+</body>
+</html>

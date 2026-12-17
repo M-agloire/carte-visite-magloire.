@@ -1,0 +1,23 @@
+CARTE DE VISITE NUMERIQUE — MAGLOIRE IBENGE MWANZA
+
+Contenu
+- index.html : page web responsive
+- assets/ulinzi-logo.png : logo fourni, conservé sans modification
+
+Fonctionnalités
+- Liens WhatsApp, téléphone, e-mail et site ULINZI
+- Bouton de téléchargement d'un contact vCard (.vcf)
+- Partage de la carte
+- QR code généré à partir de l'URL réelle de la page publiée
+
+Publication indépendante sur Cloudflare Pages
+1. Décompressez ce dossier.
+2. Dans Cloudflare, ouvrez Workers & Pages > Create > Pages > Upload assets (ou Direct Upload).
+3. Téléversez le contenu du dossier, en conservant index.html à la racine et le dossier assets.
+4. Publiez le projet. Cloudflare attribuera une adresse *.pages.dev indépendante.
+5. Ouvrez l'adresse publiée avec Internet : le QR code affichera l'URL réelle.
+
+Important
+- Le QR code ne peut pas être définitif avant la publication, car l'adresse publique n'est pas encore connue.
+- La génération du QR utilise une bibliothèque CDN ; la page doit être connectée à Internet pour afficher le QR.
+- Vérifiez le numéro, l'e-mail et les liens après publication avant de diffuser le QR.
